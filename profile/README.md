@@ -23,6 +23,10 @@
 
 **RushHush** 致力于提供可完全自托管、无第三方云服务绑定的语音通话与频道协作体验。系统在传输层采用 **Server 转发（内嵌 Pion WebRTC 音频 SFU）** 与 **EasyTier 用户态直连 P2P** 双模架构，在保障低延迟点对点通话的同时，兼顾大房间分发、浏览器兼容、弱网兜底与隐私中继保护。
 
+> **为什么叫 RushHush？** — *Rush for latency, Hush for noise & privacy.*（极速低延迟，静谧护隐私）
+> - **Rush（极速响应）**：代表毫秒级低延迟实时通话与游戏开黑联机体验（EasyTier 用户态 P2P 直连与按需 TUN 联机）。
+> - **Hush（静谧与私密）**：代表自托管零云依赖的私密通信（`privacyRelayOnly` 隐藏公网 IP、房间级隔离），以及 DeepFilterNet3 / RNNoise AI 降噪对环境底噪的静默过滤。
+
 ### 核心特性
 
 - **双模传输引擎（`auto` / `server` / `p2p`）**

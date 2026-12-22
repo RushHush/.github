@@ -15,6 +15,8 @@
 [![React](https://img.shields.io/badge/Web-React_19_%2B_Vite-61DAFB?style=flat-square)](https://github.com/RushHush/rushhush-web)
 [![Flutter](https://img.shields.io/badge/Mobile-Flutter-02569B?style=flat-square)](https://github.com/RushHush/rushhush-mobile)
 
+**简体中文** · [English](https://github.com/RushHush/.github/blob/main/profile/README.en.md)
+
 </div>
 
 ---
